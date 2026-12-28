@@ -1,5 +1,5 @@
 {
-  "lastDate": "2026-12-27",
+  "lastDate": "2026-12-28",
   "seenAsins": [
     "B08C8XFQMN",
     "B092P12K71",
@@ -892,24 +892,9 @@
     "B01H63GQWO": false
   },
   "changesToday": {
-    "newAsins": [
-      "B0CW3TF9X8",
-      "B0HMKCSDRF",
-      "B0GYM24548",
-      "B0GC7YY5JK",
-      "B01H63GQWO"
-    ],
-    "onSaleAsins": [
-      "B0CW3TF9X8",
-      "B0HMKCSDRF",
-      "B0GYM24548",
-      "B0GC7YY5JK",
-      "B01H63GQWO"
-    ],
-    "priceDropAsins": [
-      "B0F257H5YF",
-      "B0CXZC5PB2"
-    ],
+    "newAsins": [],
+    "onSaleAsins": [],
+    "priceDropAsins": [],
     "removedAsins": []
   }
 }
