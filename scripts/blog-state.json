@@ -367,7 +367,7 @@
     "B0BVDJ293G": 31.62,
     "B0C9V75P93": 31.64,
     "B0CZF874CW": 30.64,
-    "B0CKS5T6LM": 17.58,
+    "B0CKS5T6LM": 17.4,
     "B0DWZD6QQ6": 20.49,
     "B0F6GBPTF1": 21.39,
     "B0H9M6JFHL": 17.26,
@@ -431,7 +431,7 @@
     "B0189PVAWY": 23.61,
     "B0741F3M7C": 29.69,
     "B0CVBL96F9": 17.57,
-    "B0CYQYCZ9B": 20.05,
+    "B0CYQYCZ9B": 19.96,
     "B0FL88D4F3": 29.99,
     "B09M8WKTN7": 0,
     "B08G6MHRWC": 23.45,
@@ -464,7 +464,7 @@
     "B0FV9699MD": 16.23,
     "B0GW16V4MF": 24.09,
     "B0B8QSYV7D": 17.51,
-    "B0BV5PZY3F": 17.29,
+    "B0BV5PZY3F": 17.3,
     "B0F94KQQ6X": 18.54,
     "B0BV549933": 21.59,
     "B0FB63LD1T": 21.09,
@@ -936,7 +936,10 @@
       "B0F3631QYW",
       "B0CYMLF2R6"
     ],
-    "priceDropAsins": [],
+    "priceDropAsins": [
+      "B0CKS5T6LM",
+      "B0CYQYCZ9B"
+    ],
     "removedAsins": []
   }
 }
