@@ -1,5 +1,5 @@
 {
-  "lastDate": "2026-12-31",
+  "lastDate": "2027-01-02",
   "seenAsins": [
     "B08C8XFQMN",
     "B092P12K71",
@@ -300,7 +300,12 @@
     "B0911J1F3J",
     "B0GM1MKJ3C",
     "B09TG61ZSH",
-    "B0FPZR6JBH"
+    "B0FPZR6JBH",
+    "B0FGJF1788",
+    "B0HTXWCZRQ",
+    "B0C21MDWQD",
+    "B0F3631QYW",
+    "B0CYMLF2R6"
   ],
   "priceMap": {
     "B08C8XFQMN": 20.53,
@@ -602,7 +607,12 @@
     "B0911J1F3J": 26.99,
     "B0GM1MKJ3C": 14.01,
     "B09TG61ZSH": 14.85,
-    "B0FPZR6JBH": 19.8
+    "B0FPZR6JBH": 19.8,
+    "B0FGJF1788": 5.4,
+    "B0HTXWCZRQ": 20.66,
+    "B0C21MDWQD": 20.94,
+    "B0F3631QYW": 18.12,
+    "B0CYMLF2R6": 10.97
   },
   "onSaleMap": {
     "B08C8XFQMN": false,
@@ -904,11 +914,28 @@
     "B0911J1F3J": false,
     "B0GM1MKJ3C": false,
     "B09TG61ZSH": false,
-    "B0FPZR6JBH": false
+    "B0FPZR6JBH": false,
+    "B0FGJF1788": false,
+    "B0HTXWCZRQ": false,
+    "B0C21MDWQD": false,
+    "B0F3631QYW": false,
+    "B0CYMLF2R6": false
   },
   "changesToday": {
-    "newAsins": [],
-    "onSaleAsins": [],
+    "newAsins": [
+      "B0FGJF1788",
+      "B0HTXWCZRQ",
+      "B0C21MDWQD",
+      "B0F3631QYW",
+      "B0CYMLF2R6"
+    ],
+    "onSaleAsins": [
+      "B0FGJF1788",
+      "B0HTXWCZRQ",
+      "B0C21MDWQD",
+      "B0F3631QYW",
+      "B0CYMLF2R6"
+    ],
     "priceDropAsins": [],
     "removedAsins": []
   }
